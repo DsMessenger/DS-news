@@ -1,0 +1,344 @@
+@import url('https://fonts.googleapis.com/css2?family=Alef:wght@400;700&family=Roboto+Slab:wght@300;400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background: #f9f9f7;
+    color: #25232a;
+    font-family: "Roboto Slab", Georgia, serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    pointer-events: none;
+}
+
+button {
+    font: inherit;
+    cursor: default;
+    pointer-events: none;
+}
+
+header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+    min-height: 66px;
+    margin: 0;
+    padding: 10px 28px;
+    background: #181332;
+    color: white;
+}
+
+.title {
+    display: flex;
+    margin: 0;
+    color: white;
+    font-family: "Roboto Slab", Georgia, serif;
+}
+
+.title h1 {
+    margin: 0;
+    font-size: 27px;
+    letter-spacing: 0.3px;
+}
+
+.pages {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: clamp(24px, 6vw, 58px);
+    margin: 0 0 0 auto;
+    color: white;
+    font: 17px Alef, sans-serif;
+}
+
+.search-button {
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
+
+.search {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+main {
+    flex: 1 0 auto;
+    width: 100%;
+    min-height: calc(100vh - 198px);
+    margin: 0;
+    padding: 17px clamp(18px, 2.2vw, 36px) 88px;
+    background: #f9f9f7;
+}
+
+.trending-section {
+    display: grid;
+    grid-template-columns: minmax(250px, 43%) 1fr;
+    align-items: center;
+    gap: 30px;
+    padding-bottom: 10px;
+}
+
+.trending {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    aspect-ratio: 725 / 460;
+    object-fit: cover;
+}
+
+.trending-copy {
+    padding-right: 8px;
+}
+
+.trend-label {
+    color: #b32626;
+    font: 700 13px Alef, sans-serif;
+}
+
+.trending-copy h2 {
+    margin: 5px 0 17px;
+    font-size: 16px;
+    line-height: 1.45;
+}
+
+.trending-copy p {
+    margin: 0;
+    color: #45434a;
+    font-size: 12px;
+    line-height: 1.75;
+}
+
+.trending-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 9px;
+    color: #777782;
+    font-size: 10px;
+}
+
+.categories {
+    display: flex;
+    align-items: center;
+    gap: clamp(16px, 3vw, 34px);
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 0 12px;
+    padding: 3px 10px;
+    background: #d3d5df;
+    color: #34333b;
+    font: 700 12px Alef, sans-serif;
+}
+
+
+footer a {
+    color: inherit;
+    text-decoration: none;
+    opacity: 1;
+    pointer-events: none;
+}
+
+.category-menu-icon {
+    display: block;
+    width: 22px;
+    height: 22px;
+    margin-left: 2px;
+    object-fit: contain;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(24px, 8vw, 64px);
+}
+
+.news-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: #85899f;
+    color: #30303b;
+    box-shadow: 0 2px 5px #0003;
+}
+
+.news-card > img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 492 / 242;
+    object-fit: cover;
+}
+
+.news-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 9px 11px 8px;
+}
+
+.news-content h3 {
+    margin: 0 0 13px;
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.news-content p {
+    margin: 0 0 10px;
+    font-size: 10px;
+    line-height: 1.25;
+}
+
+.author {
+    margin: auto 0 13px;
+    color: #e0e0e6;
+    font-size: 9px;
+    text-align: center;
+}
+
+footer {
+    display: grid;
+    flex-shrink: 0;
+    grid-template-columns: 1fr 0.9fr 1.3fr;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    min-height: 132px;
+    margin: 0;
+    padding: 30px clamp(24px, 3vw, 48px) 22px;
+    background: #181332;
+    color: white;
+    font-family: Alef, sans-serif;
+}
+
+.footer-logo {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.footer-logo h2 {
+    margin: 0;
+    font: 700 25px "Roboto Slab", Georgia, serif;
+}
+
+.footer-logo span {
+    font-size: 11px;
+}
+
+.footer-policy {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.footer-right {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
+
+.footer-nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.socials {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.socials img {
+    display: block;
+    width: min(250px, 100%);
+    height: auto;
+    object-fit: contain;
+}
+
+
+.submit {
+    padding: 1em;
+    margin: 1.5em;
+    color: #4560e5;
+    background: white;
+    border-color: #4560e5;
+}
+
+footer{
+    margin-top: 480px;
+}
+
+.login{
+    width: 500px;
+    margin: 1.5em;
+    padding: 1em;
+    color: white;
+    background-color: #181332;
+}
+
+.password{
+    width: 500px;
+    margin: 1.5em;
+    padding: 1em;
+    color: white;
+    background-color: #181332;
+    margin-bottom: 1px;
+}
+
+.submit{
+    width: 500px;
+    margin: 1.5em;
+    padding: 1em;
+    color: white;
+    background-color: #181332;
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-left: 480px;
+    margin-top: 200px;
+}
+
+.auth{
+    color: #181332;
+    margin-left: 180px;
+}
+
+.forgot{
+    color: #181332;
+    margin-left: 230px;
+    scale: .7;
+    height: 1px;
+}
