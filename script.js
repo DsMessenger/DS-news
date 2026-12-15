@@ -1,10 +1,15 @@
-let btn = document.querySelector(".submit")
-function login () {
-    let inputs = document.querySelectorAll("input");
-    let input_values = [];
-    for (let i = 0; i < inputs.length; i++) {
-        input_values.push(inputs[i].value);
-    }
-}
+let links = document.querySelectorAll('.scroll');
+let categorybtn = document.querySelector('.category-menu-icon')
+let categories = document.querySelectorAll(".categories-list")
+let targetID;
 
-btn.addEventListener("click", login)
+links.forEach(function (element) {
+    element.addEventListener('click', function (event) {
+        event.preventDefault();
+        targetID = element.getAttribute('href');
+        document.querySelector(targetID).scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+        })
+    })
+})

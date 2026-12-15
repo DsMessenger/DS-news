@@ -24,13 +24,11 @@ body {
 a {
     color: inherit;
     text-decoration: none;
-    pointer-events: none;
 }
 
 button {
     font: inherit;
-    cursor: default;
-    pointer-events: none;
+    cursor: pointer;
 }
 
 header {

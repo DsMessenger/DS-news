@@ -7,13 +7,13 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
+    <header id="header">
         <div class="title"><h1>DS News</h1></div>
-        <nav class="pages">
-            <a>Бизнес</a>
-            <a>Спорт</a>
-            <a>Политика</a>
-        </nav>
+        <div class="pages">
+            <a class="scroll" href="#header">Главная</a>
+            <a class="scroll" href="#trend-scroll">В тренде</a>
+            <a class="scroll" href="#news">Новости</a>
+        </div>
         <button class="search-button">
             <img class="search" src="images/Search.png" alt="Поиск">
         </button>
@@ -21,7 +21,7 @@
 
     <main>
         <section class="trending-section">
-            <img class="trending" src="images/Trending_img.png" alt="Десерты в форме лимонов">
+            <img class="trending" id="trend-scroll" src="images/Trending_img.png" alt="Десерты в форме лимонов">
             <div class="trending-copy">
                 <span class="trend-label">В тренде</span>
                 <h2 class="cake-meme">Мем с тортом отражает абсурдность ситуации с коронавирусом в мире, где ничто не является тем, чем кажется</h2>
@@ -32,12 +32,12 @@
             </div>
         </section>
 
-        <nav class="categories">
-            <a class="selected">Свежие истории</a>
-            <a>Спорт</a>
-            <a>Политика</a>
-            <a>Бизнес</a>
+        <nav class="categories" id="news">
             <img class="category-menu-icon" src="images/Category.png" alt="Категории">
+            <a class="categories-list">Свежие истории</a>
+            <a class="categories-list">Спорт</a>
+            <a class="categories-list">Политика</a>
+            <a class="categories-list">Бизнес</a>
         </nav>
 
         <section class="news-grid" id="latest" aria-label="Свежие новости">
@@ -87,5 +87,6 @@
             <div class="socials"><img src="images/Socials.webp" alt="Соцсети"></div>
         </div>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
