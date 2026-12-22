@@ -13,3 +13,10 @@ links.forEach(function (element) {
         })
     })
 })
+
+$(document).ready(function () { 
+  $('.slider, .trending-slider').bxSlider({ 
+    infiniteLoop: false, 
+    hideControlOnEnd: true 
+  }); 
+});

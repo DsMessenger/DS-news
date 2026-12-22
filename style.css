@@ -502,3 +502,12 @@ footer{
         text-align: left;
     }
 }
+
+.bx-wrapper {
+    width: 600px;
+}
+
+.trending-section .bx-wrapper {
+    width: 600px;
+    margin: 0 auto 60px;
+}
