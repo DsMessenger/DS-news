@@ -60,7 +60,8 @@ header {
     gap: clamp(24px, 6vw, 58px);
     margin: 0 0 0 auto;
     color: white;
-    font: 20px Alef, sans-serif;
+    font-family: Alef, sans-serif;
+    font-size: 20px;
 }
 
 .search-button {
@@ -89,7 +90,9 @@ main {
 
 .trend-label {
     color: #b32626;
-    font: 700 16px Alef, sans-serif;
+    font-family: Alef, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
 }
 
 .trending-copy h2 {
@@ -124,7 +127,9 @@ main {
     padding: 5px 12px;
     background: #d3d5df;
     color: #34333b;
-    font: 700 15px Alef, sans-serif;
+    font-family: Alef, sans-serif;
+    font-size: 15px;
+    font-weight: 700;
 }
 
 footer a {
@@ -214,7 +219,9 @@ footer {
 
 .footer-logo h2 {
     margin: 0;
-    font: 700 28px "Roboto Slab", Georgia, serif;
+    font-family: "Roboto Slab", Georgia, serif;
+    font-size: 28px;
+    font-weight: 700;
 }
 
 .footer-right {
@@ -263,7 +270,11 @@ footer {
     padding: 24px 0;
 }
 
-.login-form .auth,
+.login-form .auth {
+    color: #181332;
+    text-align: center;
+}
+
 .login-form .forgot {
     color: #181332;
     text-align: center;
@@ -273,7 +284,20 @@ footer {
     margin: 0 0 24px;
 }
 
-.login-form .login,
+.login-form .login {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    margin: 0 0 16px;
+    padding: 14px 16px;
+    border: 1px solid #181332;
+    border-radius: 4px;
+    color: white;
+    background: #181332;
+    font-family: "Roboto Slab", Georgia, serif;
+    font-size: 17px;
+}
+
 .login-form .password {
     display: block;
     width: 100%;
@@ -284,10 +308,14 @@ footer {
     border-radius: 4px;
     color: white;
     background: #181332;
-    font: inherit;
+    font-family: "Roboto Slab", Georgia, serif;
+    font-size: 17px;
 }
 
-.login-form .login::placeholder,
+.login-form .login::placeholder {
+    color: #d7d5e0;
+}
+
 .login-form .password::placeholder {
     color: #d7d5e0;
 }
@@ -305,7 +333,8 @@ footer {
     border-radius: 4px;
     color: white;
     background: #181332;
-    font: inherit;
+    font-family: "Roboto Slab", Georgia, serif;
+    font-size: 17px;
 }
 
 .login-page footer {
@@ -472,6 +501,7 @@ footer {
     .trending-copy { 
         width: 100%; 
     }
+
     .trend-label { 
         font-size: 13px; 
     }
@@ -501,7 +531,6 @@ footer {
         padding: 9px 10px;
         overflow-x: auto;
         white-space: nowrap;
-        -webkit-overflow-scrolling: touch;
         scrollbar-width: none;
     }
 
@@ -584,9 +613,11 @@ footer {
     .footer-logo { 
         gap: 8px; 
     }
+
     .footer-logo h2 { 
         font-size: 22px; 
     }
+
     .footer-logo span { 
         font-size: 9px; 
     }
@@ -638,8 +669,22 @@ footer {
         font-size: 22px;
     }
 
-    .login-form .login,
-    .login-form .password,
+    .login-form .login {
+        width: 100%;
+        margin-right: 0;
+        margin-left: 0;
+        padding: 13px 14px;
+        font-size: 14px;
+    }
+
+    .login-form .password {
+        width: 100%;
+        margin-right: 0;
+        margin-left: 0;
+        padding: 13px 14px;
+        font-size: 14px;
+    }
+
     .login-form .submit {
         width: 100%;
         margin-right: 0;
@@ -701,17 +746,24 @@ footer {
 
 @media (max-width: 360px) {
     header { 
-        padding-right: 12px; padding-left: 12px; 
+        padding-right: 12px; 
+        padding-left: 12px; 
     }
+
     main { 
-        padding-right: 12px; padding-left: 12px; 
+        padding-right: 12px; 
+        padding-left: 12px; 
     }
+
     .pages { 
-        gap: 8px; font-size: 12px; 
+        gap: 8px; 
+        font-size: 12px; 
     }
+
     .news-content h3 { 
         font-size: 15px; 
     }
+    
     .news-content p{ 
         font-size: 12px; 
     }
