@@ -371,12 +371,25 @@ footer {
 }
 
 .bx-wrapper {
-    width: 600px;
+    width: 100%;
+    max-width: 100%;
 }
 
 .trending-section .bx-wrapper {
-    width: 600px;
-    margin: 0 auto 60px;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 30px;
+}
+
+.trending-section .bx-viewport {
+    width: 100%;
+}
+
+.trending-slider img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
 }
 
 @media (max-width: 900px) {
@@ -403,10 +416,9 @@ footer {
         width: 100%;
     }
 
-    .trending-section .trending-slider img {
+    .trending-slider img {
         display: block;
         width: 100%;
-        aspect-ratio: 4 / 3;
         object-fit: cover;
     }
 
